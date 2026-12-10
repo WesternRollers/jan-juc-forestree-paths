@@ -1,3 +1,3 @@
-# Jan Juc Caravan Park layout (v4)
+# Jan Juc Caravan Park layout
 
-Transparent tiles show roads, walking paths, indicative site outlines and numbers, and the mapped park perimeter. Outlines are for orientation only, not survey boundaries. Roofs, utilities, records and source files are not included.
+Transparent Forestree tiles show roads, walking paths, site numbers and the mapped park perimeter. The perimeter is for orientation only, not a surveyed boundary. Individual site boundaries, roofs, utilities, records and source files are not included.
